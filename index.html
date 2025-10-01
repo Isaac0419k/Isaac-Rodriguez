@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isaac Rodriguez</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fafafa;
+      color: #333;
+    }
+
+    nav {
+      background-color: #fff;
+      border-bottom: 1px solid #dbdbdb;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      padding: 10px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #3897f0;
+    }
+
+    section {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1, h2 {
+      color: #222;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      background: #efefef;
+      margin: 5px 0;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    input, textarea {
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+
+    button {
+      background-color: #3897f0;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: #2a76c3;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#biografia">Mi Biografía</a>
+    <a href="#habilidades">Mis Habilidades</a>
+    <a href="#estudios">Mis Estudios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contáctame</a>
+  </nav>
+
+  <section id="inicio">
+    <h1>Isaac Rodriguez</h1>
+    <p>Bienvenido a mi espacio personal. Aquí comparto quién soy, mis habilidades, estudios, proyectos y cómo puedes contactarme.</p>
+  </section>
+
+  <section id="biografia">
+    <h2>Mi Biografía</h2>
+    <p>Soy un joven en busca de innovar en el mundo, de una manera interactiva para que las personas sientan al momento de hacer, sentir y vivir cada una de ellas. Me gusta aprender y me fascinan los idiomas.</p>
+    <p>Siempre tomo la iniciativa, me gusta escuchar, soy paciente, tolerante, comprensivo y respetuoso. Me gusta trabajar en equipo y valorar mucho el trabajo de las personas y sobre todo su esfuerzo al momento de hacer las cosas.</p>
+  </section>
+
+  <section id="habilidades">
+    <h2>Mis Habilidades</h2>
+    <ul>
+      <li>Soy paciente</li>
+      <li>Soy atento</li>
+      <li>Resuelvo rápido</li>
+      <li>Trabajo en equipo</li>
+      <li>Aprendo rápido</li>
+      <li>Escucho activamente</li>
+    </ul>
+  </section>
+
+  <section id="estudios">
+    <h2>Mis Estudios</h2>
+    <p>📘 Análisis y Desarrollo de Software</p>
+    <p>🌍 Idiomas</p>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <ul>
+      <li>💧 Crear una fundación que lleve agua a lugares escasos</li>
+      <li>👩‍👧 Ayudar a madres con sus hijos</li>
+      <li>🐶 Crear un refugio para perritos</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contáctame</h2>
+    <form action="mailto:isaacrodriguezlopez0032@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="Nombre" placeholder="Tu nombre" required />
+      <input type="email" name="Correo" placeholder="Tu correo electrónico" required />
+      <textarea name="Mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+      <button type="submit">Enviar mensaje</button>
+    </form>
+  </section>
+
+</body>
+</html>
